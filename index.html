@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ludothèque de Moutier | 1450 jeux et jouets à emprunter</title>
+<meta name="description" content="La ludothèque de Moutier prête plus de 1450 jeux de société, jouets, puzzles et jeux Nintendo Switch. Avenue de la Liberté 13, ouvert quatre fois par semaine.">
+<meta name="theme-color" content="#FFF7EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1C120C" media="(prefers-color-scheme: dark)">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ludothèque de Moutier">
+<meta property="og:description" content="Plus de 1450 jeux et jouets à emprunter, à l’Avenue de la Liberté 13, depuis 1980.">
+<meta property="og:image" content="assets/img/hero-etageres.jpg">
+<meta property="og:locale" content="fr_CH">
+
+<link rel="preload" href="assets/fonts/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/img/hero-etageres.jpg"
+      imagesrcset="assets/img/hero-etageres-900.jpg 900w, assets/img/hero-etageres.jpg 1600w"
+      imagesizes="100vw" fetchpriority="high">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/styles.css">
+
+<!-- Marque la page comme scriptée avant le premier rendu : sans JS,
+     les blocs à révéler restent visibles au lieu de disparaître. -->
+<script>document.documentElement.classList.add('js');</script>
+
+<!-- Données structurées : aide les moteurs de recherche et les fiches locales. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Ludothèque de Moutier",
+  "foundingDate": "1980",
+  "telephone": "+41324935010",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Avenue de la Liberté 13",
+    "postalCode": "2740",
+    "addressLocality": "Moutier",
+    "addressCountry": "CH"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday"], "opens": "15:00", "closes": "17:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "15:30", "closes": "17:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:30", "closes": "11:30" }
+  ]
+}
+</script>
+</head>
+
+<body>
+
+<!-- Jeu d’icônes Phosphor (bold), embarqué en sprite pour éviter tout appel réseau. -->
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="i-arrow-right" viewBox="0 0 256 256"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></symbol>
+<symbol id="i-arrow-up-right" viewBox="0 0 256 256"><path d="M204,64V168a12,12,0,0,1-24,0V93L72.49,200.49a12,12,0,0,1-17-17L163,76H88a12,12,0,0,1,0-24H192A12,12,0,0,1,204,64Z"/></symbol>
+<symbol id="i-baby" viewBox="0 0 256 256"><path d="M92,144a16,16,0,1,1,16-16A16,16,0,0,1,92,144Zm72-32a16,16,0,1,0,16,16A16,16,0,0,0,164,112Zm-14.4,49.85a41,41,0,0,1-43.2,0,12,12,0,1,0-12.8,20.3,65,65,0,0,0,68.8,0,12,12,0,1,0-12.8-20.3ZM236,128A108,108,0,1,1,128,20,108.12,108.12,0,0,1,236,128Zm-24,0a84.08,84.08,0,0,0-82-83.95c-9.46,14.2-10,27.28-10,28A8,8,0,0,0,136,72a12,12,0,0,1,24,0,32,32,0,0,1-64,0c0-.63.1-10.48,5-23.52A84,84,0,1,0,212,128Z"/></symbol>
+<symbol id="i-calendar-blank" viewBox="0 0 256 256"><path d="M208,28H188V24a12,12,0,0,0-24,0v4H92V24a12,12,0,0,0-24,0v4H48A20,20,0,0,0,28,48V208a20,20,0,0,0,20,20H208a20,20,0,0,0,20-20V48A20,20,0,0,0,208,28ZM68,52a12,12,0,0,0,24,0h72a12,12,0,0,0,24,0h16V76H52V52ZM52,204V100H204V204Z"/></symbol>
+<symbol id="i-clock" viewBox="0 0 256 256"><path d="M128,20A108,108,0,1,0,236,128,108.12,108.12,0,0,0,128,20Zm0,192a84,84,0,1,1,84-84A84.09,84.09,0,0,1,128,212Zm68-84a12,12,0,0,1-12,12H128a12,12,0,0,1-12-12V72a12,12,0,0,1,24,0v44h44A12,12,0,0,1,196,128Z"/></symbol>
+<symbol id="i-dice-five" viewBox="0 0 256 256"><path d="M192,28H64A36,36,0,0,0,28,64V192a36,36,0,0,0,36,36H192a36,36,0,0,0,36-36V64A36,36,0,0,0,192,28Zm12,164a12,12,0,0,1-12,12H64a12,12,0,0,1-12-12V64A12,12,0,0,1,64,52H192a12,12,0,0,1,12,12ZM104,88A16,16,0,1,1,88,72,16,16,0,0,1,104,88Zm40,40a16,16,0,1,1-16-16A16,16,0,0,1,144,128Zm40-40a16,16,0,1,1-16-16A16,16,0,0,1,184,88Zm-80,80a16,16,0,1,1-16-16A16,16,0,0,1,104,168Zm80,0a16,16,0,1,1-16-16A16,16,0,0,1,184,168Z"/></symbol>
+<symbol id="i-game-controller" viewBox="0 0 256 256"><path d="M176,116H152a12,12,0,0,1,0-24h24a12,12,0,0,1,0,24ZM104,92h-4V88a12,12,0,0,0-24,0v4H72a12,12,0,0,0,0,24h4v4a12,12,0,0,0,24,0v-4h4a12,12,0,0,0,0-24ZM244.76,202.94a40,40,0,0,1-61,5.35,7,7,0,0,1-.53-.56L144.67,164H111.33L72.81,207.73c-.17.19-.35.38-.53.56A40,40,0,0,1,4.62,173.05a1.18,1.18,0,0,1,0-.2L21,88.79A63.88,63.88,0,0,1,83.88,36H172a64.08,64.08,0,0,1,62.93,52.48,1.8,1.8,0,0,1,0,.19l16.36,84.17a1.77,1.77,0,0,1,0,.2A39.74,39.74,0,0,1,244.76,202.94ZM172,140a40,40,0,0,0,0-80H83.89A39.9,39.9,0,0,0,44.62,93.06a1.55,1.55,0,0,0,0,.21l-16.34,84a16,16,0,0,0,13,18.44,16.07,16.07,0,0,0,13.86-4.21L96.9,144.07a12,12,0,0,1,9-4.07Zm55.76,37.31-7-35.95a63.84,63.84,0,0,1-44.27,22.46l24.41,27.72a16,16,0,0,0,26.85-14.23Z"/></symbol>
+<symbol id="i-hand-heart" viewBox="0 0 256 256"><path d="M232.76,137.88a28.66,28.66,0,0,0-12-5.39C236.19,114.94,244,97.37,244,80c0-28.67-23.09-52-51.46-52A51.77,51.77,0,0,0,156,42.85,51.77,51.77,0,0,0,119.46,28C91.09,28,68,51.33,68,80c0,10.15,2.72,20.3,8.22,30.7a35.9,35.9,0,0,0-11.73,7.84L43,140H20A20,20,0,0,0,0,160v40a20,20,0,0,0,20,20H120a11.89,11.89,0,0,0,2.91-.36l64-16a11.4,11.4,0,0,0,1.79-.6l38.82-16.54c.23-.09.45-.19.67-.3a28.61,28.61,0,0,0,4.57-48.32ZM119.46,52A27.18,27.18,0,0,1,144.9,68.56a12,12,0,0,0,22.2,0A27.18,27.18,0,0,1,192.54,52C207.42,52,220,64.82,220,80c0,18.06-15,38.84-43.38,60.19L172,141.26c0-.42,0-.84,0-1.26a32,32,0,0,0-32-32H102.71C95.42,97.76,92,88.77,92,80,92,64.82,104.58,52,119.46,52ZM24,164H36v32H24Zm193.68.61-37.51,16L118.52,196H60V157l21.46-21.46A11.93,11.93,0,0,1,89.94,132H140a8,8,0,0,1,0,16H112a12,12,0,0,0,0,24h32a12.19,12.19,0,0,0,2.69-.3l67-15.41.47-.12a4.61,4.61,0,0,1,5.82,4.44A4.58,4.58,0,0,1,217.68,164.61Z"/></symbol>
+<symbol id="i-map-pin" viewBox="0 0 256 256"><path d="M128,60a44,44,0,1,0,44,44A44.05,44.05,0,0,0,128,60Zm0,64a20,20,0,1,1,20-20A20,20,0,0,1,128,124Zm0-112a92.1,92.1,0,0,0-92,92c0,77.36,81.64,135.4,85.12,137.83a12,12,0,0,0,13.76,0,259,259,0,0,0,42.18-39C205.15,170.57,220,136.37,220,104A92.1,92.1,0,0,0,128,12Zm31.3,174.71A249.35,249.35,0,0,1,128,216.89a249.35,249.35,0,0,1-31.3-30.18C80,167.37,60,137.31,60,104a68,68,0,0,1,136,0C196,137.31,176,167.37,159.3,186.71Z"/></symbol>
+<symbol id="i-house-line" viewBox="0 0 256 256"><path d="M240,204H228V144a12,12,0,0,0,12.49-19.78L142.14,25.85a20,20,0,0,0-28.28,0L15.51,124.2A12,12,0,0,0,28,144v60H16a12,12,0,0,0,0,24H240a12,12,0,0,0,0-24ZM52,121.65l76-76,76,76V204H164V152a12,12,0,0,0-12-12H104a12,12,0,0,0-12,12v52H52ZM140,204H116V164h24Z"/></symbol>
+<symbol id="i-phone" viewBox="0 0 256 256"><path d="M224,154.8l-47.09-21.11-.18-.08a19.94,19.94,0,0,0-19,1.75,13.08,13.08,0,0,0-1.12.84l-22.31,19c-13-7.05-26.43-20.37-33.49-33.21l19.06-22.66a11.76,11.76,0,0,0,.85-1.15,20,20,0,0,0,1.66-18.83,1.42,1.42,0,0,1-.08-.18L101.2,32A20.06,20.06,0,0,0,80.42,20.15,60.27,60.27,0,0,0,28,80c0,81.61,66.39,148,148,148a60.27,60.27,0,0,0,59.85-52.42A20.06,20.06,0,0,0,224,154.8ZM176,204A124.15,124.15,0,0,1,52,80,36.29,36.29,0,0,1,80.48,44.46l18.82,42L80.14,109.28a12,12,0,0,0-.86,1.16A20,20,0,0,0,78,130.08c9.42,19.28,28.83,38.56,48.31,48A20,20,0,0,0,146,176.63a11.63,11.63,0,0,0,1.11-.85l22.43-19.07,42,18.81A36.29,36.29,0,0,1,176,204Z"/></symbol>
+<symbol id="i-puzzle-piece" viewBox="0 0 256 256"><path d="M222.41,155.16a12,12,0,0,0-11.56-.69A16,16,0,0,1,188,139,16.2,16.2,0,0,1,202.8,124a15.83,15.83,0,0,1,8,1.5A12,12,0,0,0,228,114.7V72a20,20,0,0,0-20-20H176a40.15,40.15,0,0,0-12.62-29.16,39.67,39.67,0,0,0-29.94-10.76,40.08,40.08,0,0,0-37.34,37C96,50.07,96,51,96,52H64A20,20,0,0,0,44,72v28a40.15,40.15,0,0,0-29.16,12.62A40,40,0,0,0,41.1,179.9a28.3,28.3,0,0,0,2.9.1v28a20,20,0,0,0,20,20H208a20,20,0,0,0,20-20V165.31A12,12,0,0,0,222.41,155.16ZM204,204H68V165.31a12,12,0,0,0-17.15-10.84A15.9,15.9,0,0,1,42.8,156,16.2,16.2,0,0,1,28,141.06a16,16,0,0,1,22.82-15.52A12,12,0,0,0,68,114.7V76h42.7a12,12,0,0,0,10.83-17.15A15.9,15.9,0,0,1,120,50.8,16.19,16.19,0,0,1,134.94,36a16,16,0,0,1,15.53,22.81A12,12,0,0,0,161.31,76H204v24c-1,0-1.93,0-2.9.11A40,40,0,0,0,204,180h0Z"/></symbol>
+<symbol id="i-sparkle" viewBox="0 0 256 256"><path d="M199,125.31l-49.88-18.39L130.69,57a19.92,19.92,0,0,0-37.38,0L74.92,106.92,25,125.31a19.92,19.92,0,0,0,0,37.38l49.88,18.39L93.31,231a19.92,19.92,0,0,0,37.38,0l18.39-49.88L199,162.69a19.92,19.92,0,0,0,0-37.38Zm-63.38,35.16a12,12,0,0,0-7.11,7.11L112,212.28l-16.47-44.7a12,12,0,0,0-7.11-7.11L43.72,144l44.7-16.47a12,12,0,0,0,7.11-7.11L112,75.72l16.47,44.7a12,12,0,0,0,7.11,7.11L180.28,144ZM140,40a12,12,0,0,1,12-12h12V16a12,12,0,0,1,24,0V28h12a12,12,0,0,1,0,24H188V64a12,12,0,0,1-24,0V52H152A12,12,0,0,1,140,40ZM252,88a12,12,0,0,1-12,12h-4v4a12,12,0,0,1-24,0v-4h-4a12,12,0,0,1,0-24h4V72a12,12,0,0,1,24,0v4h4A12,12,0,0,1,252,88Z"/></symbol>
+<symbol id="i-ticket" viewBox="0 0 256 256"><path d="M232,108a12,12,0,0,0,12-12V64a20,20,0,0,0-20-20H32A20,20,0,0,0,12,64V96a12,12,0,0,0,12,12,20,20,0,0,1,0,40,12,12,0,0,0-12,12v32a20,20,0,0,0,20,20H224a20,20,0,0,0,20-20V160a12,12,0,0,0-12-12,20,20,0,0,1,0-40ZM36,170.34a44,44,0,0,0,0-84.68V68H88V188H36Zm184,0V188H112V68H220V85.66a44,44,0,0,0,0,84.68Z"/></symbol>
+<symbol id="i-users-three" viewBox="0 0 256 256"><path d="M164.38,181.1a52,52,0,1,0-72.76,0,75.89,75.89,0,0,0-30,28.89,12,12,0,0,0,20.78,12,53,53,0,0,1,91.22,0,12,12,0,1,0,20.78-12A75.89,75.89,0,0,0,164.38,181.1ZM100,144a28,28,0,1,1,28,28A28,28,0,0,1,100,144Zm147.21,9.59a12,12,0,0,1-16.81-2.39c-8.33-11.09-19.85-19.59-29.33-21.64a12,12,0,0,1-1.82-22.91,20,20,0,1,0-24.78-28.3,12,12,0,1,1-21-11.6,44,44,0,1,1,73.28,48.35,92.18,92.18,0,0,1,22.85,21.69A12,12,0,0,1,247.21,153.59Zm-192.28-24c-9.48,2.05-21,10.55-29.33,21.65A12,12,0,0,1,6.41,136.79,92.37,92.37,0,0,1,29.26,115.1a44,44,0,1,1,73.28-48.35,12,12,0,1,1-21,11.6,20,20,0,1,0-24.78,28.3,12,12,0,0,1-1.82,22.91Z"/></symbol>
+</defs></svg>
+
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+
+<!-- ==============================================================
+     En-tête : une seule ligne au-delà de 900 px, tiroir en dessous.
+     ============================================================== -->
+<header class="entete" id="entete">
+  <div class="entete__inner">
+    <a class="marque" href="#accueil">
+      <span class="marque__pastille" aria-hidden="true">
+        <svg class="ico"><use href="#i-dice-five"></use></svg>
+      </span>
+      <span class="marque__texte">
+        <strong>Ludothèque</strong>
+        <span>de Moutier</span>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <ul class="nav__liste">
+        <li><a href="#notre-ludo">Notre ludo</a></li>
+        <li><a href="#jeux">Jeux &amp; jouets</a></li>
+        <li><a href="#abonnements">Abonnements</a></li>
+        <li><a href="#agenda">Agenda</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn btn--primaire btn--compact nav__cta" href="#abonnements">Devenir membre</a>
+    </nav>
+
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav">
+      <span class="burger__barres" aria-hidden="true"></span>
+      <span class="sr-only">Ouvrir le menu</span>
+    </button>
+  </div>
+</header>
+
+<main id="contenu">
+
+  <!-- ============================================================
+       1. Hero : photographie d’étagères en fond, contenu à gauche.
+       ============================================================ -->
+  <section class="hero" id="accueil">
+    <div class="hero__media">
+      <!-- Les descripteurs de largeur reprennent exactement ceux du
+           preload dans le head : une seule image est téléchargée. -->
+      <img src="assets/img/hero-etageres.jpg"
+           srcset="assets/img/hero-etageres-900.jpg 900w,
+                   assets/img/hero-etageres.jpg 1600w"
+           sizes="100vw"
+           alt="Étagères remplies de boîtes de jeux de société et de puzzles"
+           width="1600" height="1067" fetchpriority="high" decoding="async">
+    </div>
+
+    <div class="hero__voile" aria-hidden="true"></div>
+
+    <div class="hero__contenu">
+      <h1 class="hero__titre">
+        1450 jeux vous attendent<br>
+        <span class="souligne">à deux pas de chez vous</span>
+      </h1>
+      <p class="hero__texte">
+        Jeux de société, jouets, puzzles et consoles. Ouvert à toutes et tous,
+        quatre fois par semaine.
+      </p>
+      <div class="hero__actions">
+        <a class="btn btn--primaire" href="#abonnements">
+          Devenir membre
+          <svg class="ico" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+        <a class="btn btn--clair" href="https://ludo-moutier.ch/webludo/pages/jeux.php" target="_blank" rel="noopener">
+          Voir le catalogue
+          <svg class="ico" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sentinelle : sert à passer l’en-tête en mode compact sans écouteur de défilement. -->
+  <div id="sentinelle" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       2. Bandeau infos pratiques : horaires à gauche, venue à droite.
+       ============================================================ -->
+  <section class="pratique" aria-labelledby="pratique-titre">
+    <div class="conteneur pratique__grille">
+
+      <div class="pratique__horaires" data-reveal>
+        <div class="pratique__entete">
+          <h2 id="pratique-titre" class="titre-section titre-section--petit">Quand venir</h2>
+          <!-- Pastille calculée en direct par le script : état réel, pas décoratif. -->
+          <p class="statut" id="statut" data-statut="inconnu">
+            <span class="statut__point" aria-hidden="true"></span>
+            <span id="statut-texte">Horaires ci-dessous</span>
+          </p>
+        </div>
+
+        <dl class="horaires">
+          <div class="horaires__ligne" data-jour="1">
+            <dt>Lundi</dt><dd>15h00 à 17h00</dd>
+          </div>
+          <div class="horaires__ligne" data-jour="2">
+            <dt>Mardi</dt><dd>15h00 à 17h00</dd>
+          </div>
+          <div class="horaires__ligne" data-jour="5">
+            <dt>Vendredi</dt><dd>15h30 à 17h30</dd>
+          </div>
+          <div class="horaires__ligne" data-jour="6">
+            <dt>Samedi</dt><dd>09h30 à 11h30</dd>
+          </div>
+        </dl>
+        <p class="note">Fermé pendant les vacances scolaires.</p>
+      </div>
+
+      <div class="pratique__venue" data-reveal>
+        <a class="pratique__carte" href="https://www.google.com/maps/search/?api=1&amp;query=Avenue+de+la+Libert%C3%A9+13%2C+2740+Moutier"
+           target="_blank" rel="noopener">
+          <svg class="ico ico--rond" aria-hidden="true"><use href="#i-map-pin"></use></svg>
+          <span>
+            <strong>Avenue de la Liberté 13</strong>
+            2740 Moutier
+          </span>
+          <svg class="ico ico--fleche" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+        </a>
+        <a class="pratique__carte" href="tel:+41324935010">
+          <svg class="ico ico--rond" aria-hidden="true"><use href="#i-phone"></use></svg>
+          <span>
+            <strong>032 493 50 10</strong>
+            Pendant les heures d’ouverture
+          </span>
+          <svg class="ico ico--fleche" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       3. Notre ludo : photo + tuiles de chiffres, texte en colonne
+          étroite. Seule section en composition image/texte.
+       ============================================================ -->
+  <section class="histoire" id="notre-ludo">
+    <div class="conteneur histoire__grille">
+
+      <figure class="histoire__visuel" data-reveal>
+        <img src="assets/img/famille-jeu.jpg"
+             alt="Un grand-père et son petit-fils installés devant un échiquier"
+             width="1400" height="933" loading="lazy" decoding="async">
+        <div class="chiffres" aria-label="La ludothèque en trois chiffres">
+          <div class="chiffre"><b>1980</b><span>Année d’ouverture</span></div>
+          <div class="chiffre"><b>1450</b><span>Jeux et jouets</span></div>
+          <div class="chiffre"><b>230</b><span>Abonnés</span></div>
+        </div>
+      </figure>
+
+      <div class="histoire__texte" data-reveal>
+        <h2 class="titre-section">Une maison du jeu ouverte depuis 1980</h2>
+        <p>
+          Tout a commencé rue Centrale, avec 400 jeux, 50 abonnés et douze
+          ludothécaires bénévoles décidés à installer un petit paradis du prêt
+          dans des locaux qui ne s’y prêtaient pas vraiment.
+        </p>
+        <p>
+          Le déménagement à l’Avenue de la Liberté, en 1982, a tout changé.
+          Aujourd’hui, les rayons comptent environ 1450 jeux et jouets, et la
+          ludo reste ce qu’elle a toujours été : un lieu ouvert à tous, où l’on
+          vient découvrir, essayer, puis emporter à la maison.
+        </p>
+        <a class="lien-fleche" href="#jeux">
+          Voir ce qu’on peut emprunter
+          <svg class="ico" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       4. Collections : grille bento à 5 cellules, tailles inégales.
+       ============================================================ -->
+  <section class="collections" id="jeux">
+    <div class="conteneur">
+      <h2 class="titre-section collections__titre" data-reveal>
+        Ce qui repart dans les cabas
+      </h2>
+
+      <div class="bento">
+
+        <article class="tuile tuile--a tuile--photo" data-reveal>
+          <img src="assets/img/boites-jeux.jpg"
+               alt="Rangées de boîtes de jeux de société alignées sur une étagère"
+               width="1200" height="800" loading="lazy" decoding="async">
+          <div class="tuile__corps">
+            <svg class="ico ico--tuile" aria-hidden="true"><use href="#i-dice-five"></use></svg>
+            <h3>Jeux de société</h3>
+            <p>Des grands classiques aux sorties récentes, pour deux joueurs comme pour toute la tablée.</p>
+          </div>
+        </article>
+
+        <article class="tuile tuile--b tuile--photo" data-reveal>
+          <img src="assets/img/jouets-bois.jpg"
+               alt="Cubes en bois colorés empilés"
+               width="1200" height="800" loading="lazy" decoding="async">
+          <div class="tuile__corps">
+            <svg class="ico ico--tuile" aria-hidden="true"><use href="#i-baby"></use></svg>
+            <h3>Jouets et éveil</h3>
+            <p>Cubes, encastrements, porteurs et premiers jeux de règles pour les tout-petits.</p>
+          </div>
+        </article>
+
+        <article class="tuile tuile--c tuile--jaune" data-reveal>
+          <div class="tuile__corps">
+            <svg class="ico ico--tuile" aria-hidden="true"><use href="#i-puzzle-piece"></use></svg>
+            <h3>Puzzles et casse-têtes</h3>
+            <p>Des premiers encastrements aux grands formats, comptés pièce par pièce au retour.</p>
+          </div>
+        </article>
+
+        <article class="tuile tuile--d tuile--sombre" data-reveal>
+          <div class="tuile__corps">
+            <svg class="ico ico--tuile" aria-hidden="true"><use href="#i-game-controller"></use></svg>
+            <h3>Jeux Nintendo Switch</h3>
+            <p>Les cartouches rejoignent le catalogue et s’empruntent comme le reste.</p>
+          </div>
+        </article>
+
+        <article class="tuile tuile--e tuile--photo" data-reveal>
+          <img src="assets/img/enfant-jeu.jpg"
+               alt="Une enfant s’amuse avec des tuiles de jeu devant ses yeux"
+               width="1200" height="800" loading="lazy" decoding="async">
+          <div class="tuile__corps">
+            <svg class="ico ico--tuile" aria-hidden="true"><use href="#i-users-three"></use></svg>
+            <h3>Jeux surdimensionnés</h3>
+            <p>Baby-foot humain, jeux d’adresse format géant : de quoi occuper une fête d’école ou un anniversaire.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="collections__pied" data-reveal>
+        Le catalogue complet est consultable en ligne, jeu par jeu.
+        <a class="lien-fleche" href="https://ludo-moutier.ch/webludo/pages/jeux.php" target="_blank" rel="noopener">
+          Voir le catalogue
+          <svg class="ico" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       5. Abonnements : une formule mise en avant, deux secondaires,
+          une ligne institutions, puis un bandeau location.
+          TODO à confirmer avec le comité : période de validité des
+          tarifs (annuelle ?) et durée du prêt.
+       ============================================================ -->
+  <section class="abos" id="abonnements">
+    <div class="conteneur">
+      <h2 class="titre-section abos__titre" data-reveal>
+        Un abonnement, et les rayons sont à vous
+      </h2>
+
+      <div class="abos__grille">
+
+        <article class="abo abo--vedette" data-reveal>
+          <p class="abo__quoi">4 jeux à la fois</p>
+          <p class="abo__prix"><span>CHF</span>40<span>.-</span></p>
+          <ul class="abo__liste">
+            <li>Quatre boîtes empruntées en même temps</li>
+            <li>Échange à chaque ouverture</li>
+            <li>Location occasionnelle offerte</li>
+          </ul>
+          <a class="btn btn--primaire" href="#contact">
+            Devenir membre
+            <svg class="ico" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </article>
+
+        <article class="abo abo--petit" data-reveal>
+          <p class="abo__quoi">2 jeux à la fois</p>
+          <p class="abo__prix"><span>CHF</span>25<span>.-</span></p>
+          <p class="abo__note">Pour tester la ludo sans se charger.</p>
+        </article>
+
+        <article class="abo abo--petit" data-reveal>
+          <p class="abo__quoi">6 jeux à la fois</p>
+          <p class="abo__prix"><span>CHF</span>50<span>.-</span></p>
+          <p class="abo__note">Pour les familles qui jouent beaucoup.</p>
+        </article>
+
+        <article class="abo abo--large" data-reveal>
+          <svg class="ico ico--rond" aria-hidden="true"><use href="#i-house-line"></use></svg>
+          <div>
+            <p class="abo__quoi">Écoles et institutions</p>
+            <p class="abo__note">Six jeux à la fois, tarif adapté aux classes, crèches et foyers de la région.</p>
+          </div>
+          <p class="abo__prix abo__prix--ligne"><span>CHF</span>30<span>.-</span></p>
+        </article>
+
+      </div>
+
+      <div class="location" data-reveal>
+        <svg class="ico ico--rond" aria-hidden="true"><use href="#i-ticket"></use></svg>
+        <div class="location__texte">
+          <h3>Juste pour une fête ?</h3>
+          <p>
+            Location occasionnelle de 6 jeux à CHF 30.- avec une caution de CHF 50.-.
+            Pour les abonnés, elle est gratuite et sans caution.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       6. Agenda : une actualité en grand, deux en colonne.
+       ============================================================ -->
+  <section class="agenda" id="agenda">
+    <div class="conteneur">
+      <h2 class="titre-section agenda__titre" data-reveal>Ce qui se prépare</h2>
+
+      <div class="agenda__grille">
+
+        <article class="actu actu--vedette" data-reveal>
+          <img src="assets/img/table-jeux.jpg"
+               alt="Un groupe attablé autour d’une partie de cartes"
+               width="1400" height="933" loading="lazy" decoding="async">
+          <div class="actu__corps">
+            <p class="actu__date">
+              <svg class="ico" aria-hidden="true"><use href="#i-calendar-blank"></use></svg>
+              <time datetime="2026-09-12">Samedi 12 septembre 2026</time>
+            </p>
+            <h3>Tournoi de baby-foot humain géant</h3>
+            <p>
+              Des équipes attachées à la même barre, un ballon et beaucoup de
+              fous rires. Inscriptions à la ludo pendant les heures d’ouverture.
+            </p>
+          </div>
+        </article>
+
+        <div class="agenda__colonne">
+          <article class="actu" data-reveal>
+            <div class="actu__corps">
+              <p class="actu__date">
+                <svg class="ico" aria-hidden="true"><use href="#i-sparkle"></use></svg>
+                Nouveau au catalogue
+              </p>
+              <h3>Les jeux Nintendo Switch arrivent</h3>
+              <p>Une première sélection de cartouches est disponible au prêt, dans les mêmes conditions que les boîtes.</p>
+            </div>
+          </article>
+
+          <article class="actu" data-reveal>
+            <div class="actu__corps">
+              <p class="actu__date">
+                <svg class="ico" aria-hidden="true"><use href="#i-hand-heart"></use></svg>
+                Rejoindre l’équipe
+              </p>
+              <h3>La ludo cherche des animatrices et animateurs</h3>
+              <p>Quelques heures par mois suffisent pour tenir une permanence et faire découvrir les nouveautés.</p>
+              <a class="lien-fleche" href="#contact">
+                Nous contacter
+                <svg class="ico" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       7. Bloc de contact : bandeau plein rouge, coordonnées et accès.
+       ============================================================ -->
+  <section class="venir" id="contact">
+    <div class="conteneur venir__grille">
+      <div data-reveal>
+        <h2 class="titre-section venir__titre">Passez nous voir</h2>
+        <p class="venir__intro">
+          On vous montre les rayons, on vous explique les règles, et vous
+          repartez avec une boîte sous le bras. L’inscription se fait sur place,
+          en quelques minutes.
+        </p>
+        <div class="venir__actions">
+          <a class="btn btn--jaune" href="https://www.google.com/maps/search/?api=1&amp;query=Avenue+de+la+Libert%C3%A9+13%2C+2740+Moutier"
+             target="_blank" rel="noopener">
+            Itinéraire
+            <svg class="ico" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+          </a>
+          <a class="btn btn--contour" href="tel:+41324935010">
+            032 493 50 10
+            <svg class="ico" aria-hidden="true"><use href="#i-phone"></use></svg>
+          </a>
+        </div>
+      </div>
+
+      <ul class="venir__infos" data-reveal>
+        <li>
+          <svg class="ico" aria-hidden="true"><use href="#i-map-pin"></use></svg>
+          <span><strong>Avenue de la Liberté 13</strong>2740 Moutier</span>
+        </li>
+        <li>
+          <svg class="ico" aria-hidden="true"><use href="#i-clock"></use></svg>
+          <span><strong>Lundi et mardi</strong>15h00 à 17h00</span>
+        </li>
+        <li>
+          <svg class="ico" aria-hidden="true"><use href="#i-clock"></use></svg>
+          <span><strong>Vendredi</strong>15h30 à 17h30</span>
+        </li>
+        <li>
+          <svg class="ico" aria-hidden="true"><use href="#i-clock"></use></svg>
+          <span><strong>Samedi</strong>09h30 à 11h30</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pied">
+  <div class="conteneur pied__grille">
+    <div class="pied__marque">
+      <span class="marque__pastille" aria-hidden="true">
+        <svg class="ico"><use href="#i-dice-five"></use></svg>
+      </span>
+      <p>
+        <strong>Ludothèque de Moutier</strong>
+        Avenue de la Liberté 13, 2740 Moutier
+      </p>
+    </div>
+
+    <nav class="pied__liens" aria-label="Navigation de pied de page">
+      <a href="#notre-ludo">Notre ludo</a>
+      <a href="#jeux">Jeux &amp; jouets</a>
+      <a href="#abonnements">Abonnements</a>
+      <a href="#agenda">Agenda</a>
+      <a href="https://ludo-moutier.ch/webludo/pages/jeux.php" target="_blank" rel="noopener">Catalogue en ligne</a>
+      <a href="https://www.ludo-moutier.ch/index.php/jeux-et-jouets/mes-locations" target="_blank" rel="noopener">Mes locations</a>
+    </nav>
+
+    <p class="pied__mention">Un lieu tenu par des bénévoles depuis 1980.</p>
+  </div>
+</footer>
+
+<script src="assets/js/script.js" defer></script>
+</body>
+</html>
